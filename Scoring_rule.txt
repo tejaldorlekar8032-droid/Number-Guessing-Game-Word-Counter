@@ -1,0 +1,23 @@
+Scoring Rule
+
+1. The player starts with 100 points.
+2. Every wrong guess reduces the score by 10 points.
+3. A correct guess means the player wins.
+4. If the player uses all 5 attempts, the game is over.
+5. The highest score is saved as the Best Score.
+
+Example
+
+Suppose the secret number is 50.
+Attempt	Guess	Result	Score
+1	30	Too low	90
+2	70	Too high	80
+3	40	Too low	70
+4	50	Correct!	70
+Final Score: 70 points
+
+Formula:
+
+Score = 100 - (Wrong Guesses × 10)
+
+For example: 100 - (3 × 10) = 70 points.
